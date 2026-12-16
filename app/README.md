@@ -1,9 +1,16 @@
 # 設備点検台帳
 
-リポジトリ直下から端末で実行します。
+Python 3.11 以上を使います。リポジトリ直下で初回に仮想環境を作成してください。
+CI と同じ Python 3.12 を使う場合は python3.11 を python3.12 に置き換えます。
 
+    python3.11 -m venv ../dxsec-lab-venv
+    source ../dxsec-lab-venv/bin/activate
+    python3 -m pip install -r app/requirements.txt
+
+起動時はリポジトリ直下から次を実行します。検査も同じ仮想環境で実行してください。
+
+    source ../dxsec-lab-venv/bin/activate
     cd app
-    python3 -m pip install -r requirements.txt
     python3 app.py
 
 http://127.0.0.1:8080/ を開きます。終了は Ctrl+C です。
